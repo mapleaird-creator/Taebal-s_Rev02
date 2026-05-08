@@ -1,0 +1,27 @@
+{
+  "name": "전기자재 영수증 관리",
+  "short_name": "전기자재",
+  "description": "영수증 촬영만 하면 자재 내역과 금액이 자동으로 정리됩니다",
+  "start_url": "./electric-receipt-app.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111827",
+  "theme_color": "#FFD600",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "utilities"],
+  "screenshots": []
+}
